@@ -226,15 +226,6 @@ Mock payloads in `demo/`:
 
 ---
 
-## Roadmap (Optional)
-
-- SLA timers and escalation
-- Auto-labeling from thread metadata
-- Rich Slack cards with context timeline
-- Per-project Jira routing
-
----
-
 ## Commercial Licensing
 
 This repository is published for portfolio visibility.  
