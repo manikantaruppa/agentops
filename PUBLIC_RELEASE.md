@@ -1,33 +1,18 @@
-# Public Release Plan (Monetize Later)
+# Public Release Policy
 
-This repo is published for **portfolio visibility** only. Commercial use requires explicit permission.
+This repository is published for **portfolio visibility only**. Commercial use requires explicit written permission from the copyright holder.
 
-## What is public
-- Core architecture and flow
+## Public Scope
+- Core architecture and system flow
 - UI and orchestration logic
-- Safety/governance patterns
+- Safety and governance patterns
 
-## What is intentionally excluded
-- Tokens/secrets/env files
-- Org-specific configs
+## Excluded From Public Release
+- Tokens, secrets, and env files
+- Org‑specific configuration
 - MCP server credentials
-- Production telemetry/DB data
+- Production telemetry or DB data
 
-## Monetization strategy (recommended)
-
-1) **Portfolio-first**
-   - Public code shows system design quality.
-   - Private repo holds production configs, premium features.
-
-2) **Dual‑license**
-   - This public repo remains “All Rights Reserved”.
-   - Offer commercial licenses for companies.
-
-3) **Packaging**
-   - Provide a hosted “AgentOps Cloud” or paid enterprise install.
-
-## Next steps before going public
-- Add a demo video link
-- Add screenshots to README
-- Remove any internal org URLs or IDs
-- Publish to GitHub as a public “portfolio” repo
+## Licensing
+- This repository remains **All Rights Reserved**.
+- Commercial licensing is available by request.

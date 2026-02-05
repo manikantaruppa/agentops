@@ -244,6 +244,13 @@ For commercial licensing or enterprise deployment, contact:
 
 ---
 
+## Public Release
+
+This repository is published for portfolio visibility only.  
+Commercial use requires explicit permission. See `PUBLIC_RELEASE.md`.
+
+---
+
 ## What This Demonstrates
 
 This project demonstrates:
