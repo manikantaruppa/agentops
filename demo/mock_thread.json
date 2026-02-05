@@ -1,0 +1,14 @@
+{
+  "channel": "C0123456789",
+  "thread_ts": "1710000000.000100",
+  "messages": [
+    {
+      "user": "U_MANI",
+      "text": "We’re seeing payment retries failing for EU users since the last deploy. Error rate doubled."
+    },
+    {
+      "user": "U_RISHI",
+      "text": "Got it. I’ll investigate the retry policy and EU routing."
+    }
+  ]
+}

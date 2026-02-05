@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Node/Next
+node_modules/
+.next/
+out/
+dist/
+
+# Env files
+.env
+.env.*
+*.env
+backend/mcp_servers/*.env
+
+# Logs
+*.log
+
+# Local data
+*.sqlite
+*.db
+coverage.xml
+
+# Direnv
+.envrc
+.direnv/
+
+# Caches
+.cache/
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+.history/

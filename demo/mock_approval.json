@@ -1,0 +1,8 @@
+{
+  "run_id": "run_demo_001",
+  "intent": "thread_task_suggestion",
+  "summary": "Investigate EU payment retry failures after last deploy",
+  "assignee_options": ["Mani", "Rishi"],
+  "tool_scope": "jira:write",
+  "risk_level": "medium"
+}

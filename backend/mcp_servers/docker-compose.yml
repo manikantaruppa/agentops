@@ -1,0 +1,15 @@
+services:
+  slack_mcp:
+    image: ghcr.io/korotovsky/slack-mcp-server:latest
+    ports:
+      - "13080:13080"
+    env_file:
+      - ./slack.env
+
+  jira_mcp:
+    image: ghcr.io/sooperset/mcp-atlassian:latest
+    command: ["--transport", "sse", "--port", "9000", "-vv"]
+    ports:
+      - "9000:9000"
+    env_file:
+      - ./atlassian.env
